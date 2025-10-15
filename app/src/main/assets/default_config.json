@@ -1,0 +1,15 @@
+{
+  "mappings": [
+    { "sourceGroup": "测试1", "targetGroup": "测试2", "enabled": true }
+  ],
+  "rate_limit": {
+    "mode": "token_buckets",
+    "text_bucket": { "capacity": 3, "fill_rate_per_sec": 0.83, "warm_start_tokens": 3 },
+    "media_bucket": { "capacity": 2, "fill_rate_per_sec": 0.2857, "warm_start_tokens": 2 }
+  },
+  "features": {
+    "keyword_filter_enabled": false,
+    "media_forward_enabled": true
+  }
+}
+

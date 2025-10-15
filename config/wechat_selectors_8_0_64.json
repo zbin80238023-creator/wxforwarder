@@ -1,0 +1,17 @@
+{
+  "version": "8.0.64",
+  "package": "com.tencent.mm",
+  "selectors": {
+    "home_search_button": { "by": "textContains", "value": "搜索" },
+    "search_input": { "by": "viewId", "value": "com.tencent.mm:id/bhn" },
+    "chat_item_list": { "by": "viewId", "value": "com.tencent.mm:id/b5" },
+    "chat_input": { "by": "viewId", "value": "com.tencent.mm:id/b4a" },
+    "send_button": { "by": "text", "value": "发送" },
+    "more_button": { "by": "descContains", "value": "更多功能按钮" },
+    "forward_menu": { "by": "text", "value": "转发" },
+    "save_menu": { "by": "text", "value": "保存到手机" },
+    "confirm_button": { "by": "text", "value": "确定" },
+    "back_button": { "by": "desc", "value": "返回" }
+  }
+}
+
